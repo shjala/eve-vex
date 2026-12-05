@@ -4,8 +4,8 @@
   "author": "eve-security@lists.lfedge.org",
   "role": "Draft; not an approved supplier publication",
   "timestamp": "2026-11-16T11:54:37.104918894Z",
-  "last_updated": "2026-11-16T14:08:28.695219194Z",
-  "version": 6,
+  "last_updated": "2026-12-05T10:01:04.686373Z",
+  "version": 7,
   "tooling": "CVE Watch OpenVEX",
   "statements": [
     {
@@ -17,7 +17,18 @@
       },
       "products": [
         {
-          "@id": "urn:cvewatch:inventory:dbe59a598afc859f9852313fd3f0765ee8d38989d36d2f0b5f97fce28b29a7fb",
+          "@id": "pkg:oci/eve@sha256:253685c8ec99b00871cef01298497f9887c705b3d7a02d726bb3b0d9d9f5cf2c?repository_url=index.docker.io/lfedge/eve",
+          "subcomponents": [
+            {
+              "@id": "pkg:apk/busybox/libcrypto3@3.5.4-r0?arch=x86_64\u0026distro=busybox-1.37.0\u0026upstream=openssl"
+            },
+            {
+              "@id": "pkg:apk/busybox/libssl3@3.5.4-r0?arch=x86_64\u0026distro=busybox-1.37.0\u0026upstream=openssl"
+            }
+          ]
+        },
+        {
+          "@id": "pkg:oci/eve@sha256:3318698333fdd3913a02ffe1b05f3d8ff34c1974283e1cdef3072fda58243190?repository_url=index.docker.io/lfedge/eve",
           "subcomponents": [
             {
               "@id": "pkg:apk/busybox/libcrypto3@3.5.4-r0?arch=x86_64\u0026distro=busybox-1.37.0\u0026upstream=openssl"
@@ -43,7 +54,79 @@
       },
       "products": [
         {
-          "@id": "urn:cvewatch:inventory:dbe59a598afc859f9852313fd3f0765ee8d38989d36d2f0b5f97fce28b29a7fb",
+          "@id": "pkg:oci/eve@sha256:253685c8ec99b00871cef01298497f9887c705b3d7a02d726bb3b0d9d9f5cf2c?repository_url=index.docker.io/lfedge/eve",
+          "subcomponents": [
+            {
+              "@id": "pkg:golang/golang.org/x/crypto@v0.0.0-20220408190544-5352b0902921"
+            }
+          ]
+        },
+        {
+          "@id": "pkg:oci/eve@sha256:3318698333fdd3913a02ffe1b05f3d8ff34c1974283e1cdef3072fda58243190?repository_url=index.docker.io/lfedge/eve",
+          "subcomponents": [
+            {
+              "@id": "pkg:golang/golang.org/x/crypto@v0.0.0-20220408190544-5352b0902921"
+            }
+          ]
+        },
+        {
+          "@id": "pkg:oci/eve@sha256:86097ad2c1f1ba878fd53e1f9ce41f26f1392a32710c243d740dac61a2fde01a?repository_url=index.docker.io/lfedge/eve",
+          "subcomponents": [
+            {
+              "@id": "pkg:golang/golang.org/x/crypto@v0.0.0-20220408190544-5352b0902921"
+            }
+          ]
+        },
+        {
+          "@id": "pkg:oci/eve@sha256:ca5a603aedfc578311a6d62bc05471e867c28ad203cc9b980123c9b388bdb554?repository_url=index.docker.io/lfedge/eve",
+          "subcomponents": [
+            {
+              "@id": "pkg:golang/golang.org/x/crypto@v0.0.0-20220408190544-5352b0902921"
+            }
+          ]
+        },
+        {
+          "@id": "pkg:oci/eve@sha256:5eb152eca1e080d52094c3f8a0ac601d2bde3f450770bfef78816d22fc9d1a52?repository_url=index.docker.io/lfedge/eve",
+          "subcomponents": [
+            {
+              "@id": "pkg:golang/golang.org/x/crypto@v0.0.0-20220408190544-5352b0902921"
+            }
+          ]
+        },
+        {
+          "@id": "pkg:oci/eve@sha256:e52bd87588d78fdde63d17af233802b035b52679691f7c82f76351c9b399c15b?repository_url=index.docker.io/lfedge/eve",
+          "subcomponents": [
+            {
+              "@id": "pkg:golang/golang.org/x/crypto@v0.0.0-20220408190544-5352b0902921"
+            }
+          ]
+        },
+        {
+          "@id": "pkg:oci/eve@sha256:b44a6419aa22a2db9e7ad524efc10a921de636395445fd2d81fe6fffb49a8c1f?repository_url=index.docker.io/lfedge/eve",
+          "subcomponents": [
+            {
+              "@id": "pkg:golang/golang.org/x/crypto@v0.0.0-20220408190544-5352b0902921"
+            }
+          ]
+        },
+        {
+          "@id": "pkg:oci/eve@sha256:780f3179a4d5a2f87e0facf8b16a0730b1f1e4857c6c3bf001b25d882b0065e8?repository_url=index.docker.io/lfedge/eve",
+          "subcomponents": [
+            {
+              "@id": "pkg:golang/golang.org/x/crypto@v0.0.0-20220408190544-5352b0902921"
+            }
+          ]
+        },
+        {
+          "@id": "pkg:oci/eve@sha256:85dd03401b7670749fb60d5130d3c52fd3fd023bd373285ad80b34668f9e05d0?repository_url=index.docker.io/lfedge/eve",
+          "subcomponents": [
+            {
+              "@id": "pkg:golang/golang.org/x/crypto@v0.0.0-20220408190544-5352b0902921"
+            }
+          ]
+        },
+        {
+          "@id": "pkg:oci/eve@sha256:51e8fad6f02e8130c9bee1a24975e370df5eed6394a462e3316b50dfc351bfe9?repository_url=index.docker.io/lfedge/eve",
           "subcomponents": [
             {
               "@id": "pkg:golang/golang.org/x/crypto@v0.0.0-20220408190544-5352b0902921"
